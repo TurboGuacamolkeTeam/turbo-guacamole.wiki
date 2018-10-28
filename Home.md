@@ -1,4 +1,4 @@
-#Welcome to the turbo-guacamole wiki!
+![fj](https://www.amazon.co.uk/Munchkin-Hot-Safety-Bath-Duck/dp/B000GUZC2A/ref=pd_lpo_vtph_21_bs_lp_img_1/257-8394291-7621844?_encoding=UTF8&psc=1&refRID=SBY53650XW333616JTVN)#Welcome to the turbo-guacamole wiki!
 
  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque a sodales nibh. Aliquam sed libero varius quam ornare imperdiet. Phasellus eu lacinia velit. Nullam luctus viverra leo eu hendrerit. Proin ornare molestie tincidunt. Nam ac tincidunt purus. Fusce dignissim lorem a magna laoreet, ut pretium turpis vestibulum. Duis dignissim tellus eu elit porta, vitae maximus libero faucibus.
 
